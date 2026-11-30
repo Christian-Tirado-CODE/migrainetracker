@@ -1,4 +1,5 @@
 pluginManagement {
+    includeBuild("build-logic")
     repositories {
         google {
             content {
@@ -24,4 +25,7 @@ dependencyResolutionManagement {
 
 rootProject.name = "migrainetracker"
 include(":app")
+include(":core:common")
+include(":core:data")
+include(":core:designsystem")
  
