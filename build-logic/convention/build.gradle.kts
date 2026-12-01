@@ -2,7 +2,7 @@ plugins {
     `kotlin-dsl`
 }
 
-group = "dev.christiantirado.migrainetracker"   // match your real package
+group = "dev.christiantirado.migrainetracker" // match your real package
 
 java {
     sourceCompatibility = JavaVersion.VERSION_17
@@ -14,8 +14,6 @@ kotlin {
         jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
     }
 }
-
-
 
 dependencies {
     compileOnly(libs.android.gradlePlugin)
